@@ -2,7 +2,6 @@
 
 * der Stift:
 * 1x1 pixel größe des "pinsels"
-
 * die Farben:
 * -#0000000 : reinweiß -> der Weg
 * -#ffffff: reinschwarz -> Mauer
