@@ -1,4 +1,4 @@
-#** How To Labyrinth-Maske malen**
+# How To Labyrinth-Maske malen
 
 *der Stift:
 *1x1 pixel größe des "pinsels"
@@ -9,4 +9,4 @@
 *-#ff0000: reinrot -> leerblock (durchsichtig -> Background)
 *-#00ff00: reingrün -> Spieler-Start-Position
 *-#0000ff: reinblau -> Ziel
-
+``
