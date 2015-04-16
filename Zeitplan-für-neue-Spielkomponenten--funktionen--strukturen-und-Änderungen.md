@@ -1,18 +1,18 @@
 ## Update 2:
 
 
-# Struktur:
+### Struktur:
 - InGame Menü
 
-# neue Funktionen/Komponenten:
+### neue Funktionen/Komponenten:
 - Löcher im Boden, durch die man fällt und sofort stirbt
 
-# Änderungen:
+### Änderungen:
 - Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen
 - Menü Revamp
 - Gamestate GameOver anpassen
 
-# Grafiken:
+### Grafiken:
 - Menü-Grafiken
 - InGame Menü-Grafiken
 - Blockgrafik
@@ -23,17 +23,17 @@
 ## Update 3:
 
 
-# Struktur:
+### Struktur:
 - Speicherstände
 
-# neue Funktionen/Komponenten:
+### neue Funktionen/Komponenten:
 - Bewegliche Mauern
 - Storyline
 
-# Änderungen:
+### Änderungen:
 - Hauptmenü anpassen zum Spiel laden
 
-# Grafiken:
+### Grafiken:
 - Maueranimation
 - Speicherstandgrafik/-menü
 
@@ -42,17 +42,17 @@
 ## Update 4:
 
 
-# Struktur:
+### Struktur:
 - 2. GameOver Gamestate + abstract GameOver Gamestate
 
-# neue Funktionen/Komponenten:
+### neue Funktionen/Komponenten:
 - Fallen
 - Selbstrettung bei drohendem Tod
 
-# Änderungen:
+### Änderungen:
 /
 
-# Grafiken:
+### Grafiken:
 - Fallengrafiken und -animationen
 - Sterbeanimation
 
@@ -61,19 +61,19 @@
 ## Update 5:
 
 
-# Struktur:
+### Struktur:
 - Inventar
 - Charakterübersicht/Werteübersicht
 
-# neue Funktionen/Komponenten:
+### neue Funktionen/Komponenten:
 - Gegner
 - Items (Potions und andere Verbrauchsgestände)
 - Equip (Waffen und andere Gebrauchsgegenstände)
 
-# Änderungen:
+### Änderungen:
 - Spielerwerte
 
-# Grafiken:
+### Grafiken:
 - Gegnergrafiken und Bewegungsanimation
 - Spieler und Gegneranimationen: Kampfanimation
 - Itemgrafiken für Inventar (und Map)
@@ -83,16 +83,17 @@
 ## Update 6:
 
 
-# Struktur:
+### Struktur:
 /
 
-# neue Funktionen/Komponenten:
+### neue Funktionen/Komponenten:
 - Rätsel
 
-# Änderungen:
+### Änderungen:
 /
 
-
+### Grafiken:
+/
 
 
 
