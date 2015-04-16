@@ -1,0 +1,101 @@
+## Update 2:
+
+
+# Struktur:
+- InGame Menü
+
+# neue Funktionen/Komponenten:
+- Löcher im Boden, durch die man fällt und sofort stirbt
+
+# Änderungen:
+- Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen
+- Menü Revamp
+- Gamestate GameOver anpassen
+
+# Grafiken:
+- Menü-Grafiken
+- InGame Menü-Grafiken
+- Blockgrafik
+- Fallanimation
+
+
+
+## Update 3:
+
+
+# Struktur:
+- Speicherstände
+
+# neue Funktionen/Komponenten:
+- Bewegliche Mauern
+- Storyline
+
+# Änderungen:
+- Hauptmenü anpassen zum Spiel laden
+
+# Grafiken:
+- Maueranimation
+- Speicherstandgrafik/-menü
+
+
+
+## Update 4:
+
+
+# Struktur:
+- 2. GameOver Gamestate + abstract GameOver Gamestate
+
+# neue Funktionen/Komponenten:
+- Fallen
+- Selbstrettung bei drohendem Tod
+
+# Änderungen:
+/
+
+# Grafiken:
+- Fallengrafiken und -animationen
+- Sterbeanimation
+
+
+
+## Update 5:
+
+
+# Struktur:
+- Inventar
+- Charakterübersicht/Werteübersicht
+
+# neue Funktionen/Komponenten:
+- Gegner
+- Items (Potions und andere Verbrauchsgestände)
+- Equip (Waffen und andere Gebrauchsgegenstände)
+
+# Änderungen:
+- Spielerwerte
+
+# Grafiken:
+- Gegnergrafiken und Bewegungsanimation
+- Spieler und Gegneranimationen: Kampfanimation
+- Itemgrafiken für Inventar (und Map)
+
+
+
+## Update 6:
+
+
+# Struktur:
+/
+
+# neue Funktionen/Komponenten:
+- Rätsel
+
+# Änderungen:
+/
+
+
+
+
+
+## Zusatz/Fluffcontent:
+- spezielle Blöcke, die Abwechslung zu den normalen Blöcken bieten, auf irgendeine Weise verziert sind oder sich abheben
+- verschiedene Menühintergründe? (nur für InGame und Hauptmenü, sowie deren Unterseiten, nicht das Spiel selbst; alle im Winterthema)
