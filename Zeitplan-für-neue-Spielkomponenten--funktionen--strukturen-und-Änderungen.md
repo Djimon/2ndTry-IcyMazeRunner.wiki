@@ -100,6 +100,7 @@
 
 ### neue Funktionen/Komponenten:
 - Rätsel
+- Spezialattacken Spieler
 
 ### Änderungen:
 /
