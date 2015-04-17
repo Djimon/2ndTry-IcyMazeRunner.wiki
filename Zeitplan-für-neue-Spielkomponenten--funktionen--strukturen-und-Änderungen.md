@@ -8,9 +8,12 @@
 - Löcher im Boden, durch die man fällt und sofort stirbt
 
 ### Änderungen:
-- Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen
+- Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen ✔
 - Menü Revamp
 - Gamestate GameOver anpassen
+- Fog of War-Textur: Außengröße leicht erhöhen
+- Map: Horizontale Mauertextur einarbeiten
+- Map: Switch-case nutzen
 
 ### Grafiken:
 - Menü-Grafiken
