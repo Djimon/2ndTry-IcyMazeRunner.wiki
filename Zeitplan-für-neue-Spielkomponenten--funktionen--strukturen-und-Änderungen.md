@@ -18,6 +18,9 @@
 - Blockgrafik
 - Fallanimation
 
+### Links:
+/
+
 
 
 ## Update 3:
@@ -37,6 +40,9 @@
 - Maueranimation
 - Speicherstandgrafik/-menü
 
+### Links:
+/
+
 
 
 ## Update 4:
@@ -55,6 +61,9 @@
 ### Grafiken:
 - Fallengrafiken und -animationen
 - Sterbeanimation
+
+### Links:
+/
 
 
 
@@ -78,6 +87,9 @@
 - Spieler und Gegneranimationen: Kampfanimation
 - Itemgrafiken für Inventar (und Map)
 
+### Links:
+- [Itemliste](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Itemliste)
+
 
 
 ## Update 6:
@@ -93,6 +105,9 @@
 /
 
 ### Grafiken:
+/
+
+### Links:
 /
 
 
