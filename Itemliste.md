@@ -1,6 +1,6 @@
-### Verbrauchsgegenstände
+## Verbrauchsgegenstände
 
-## Potions
+### Potions
 
 _TBD_ : HP-Regeneration
 
@@ -18,13 +18,13 @@ _TBD_ : Wunde geheilt
 
 _TBD_ : Entgiftet
 
-## Sonstiges:
+### Sonstiges:
 
 _TBD_ : Fackel --> größere Sichtweite/Fog of War
 
 _TBD_ : Holzplanke, zum Verdecken und Überqueren von Löchern im Boden
 
-### Gebrauchsgegenstände (verschiedene Stufen+Namen)
+## Gebrauchsgegenstände (verschiedene Stufen+Namen)
 
 _Schwert_ : Nahkampfwaffe
 
