@@ -5,12 +5,12 @@
 - InGame Menü
 
 ### neue Funktionen/Komponenten:
-- Löcher im Boden, durch die man fällt und sofort stirbt
+- Löcher im Boden, durch die man fällt und sofort stirbt ✔
 
 ### Änderungen:
 - Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen ✔
 - Menü Revamp
-- Gamestate GameOver anpassen
+- Gamestate GameOver anpassen ✔
 - Fog of War-Textur: Außengröße leicht erhöhen
 - Map: Horizontale Mauertextur einarbeiten
 - Map: Switch-case nutzen
@@ -19,7 +19,7 @@
 - Menü-Grafiken
 - InGame Menü-Grafiken
 - Blockgrafik
-- Fallanimation
+- Fallanimation ✔ (noch richtige Grafiken einfügen)
 
 ### Links:
 /
