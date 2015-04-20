@@ -98,14 +98,14 @@
 
 
 ### Struktur:
-/
+- verschiedene Auflösungen unterstützen
 
 ### neue Funktionen/Komponenten:
 - Rätsel
 - Spezialattacken Spieler
 
 ### Änderungen:
-/
+- jedes Sprite skalierbar mit einem einzigen static float
 
 ### Grafiken:
 /
