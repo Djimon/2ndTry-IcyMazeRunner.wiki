@@ -4,23 +4,25 @@
 
 
 ### Struktur:
-- InGame Menü
+- [ ] InGame Menü
 
 ### neue Funktionen/Komponenten:
-- Löcher im Boden, durch die man fällt und sofort stirbt ✔
+- [x] Löcher im Boden, durch die man fällt und sofort stirbt 
+- [x] Fallanimation  (noch richtige Grafiken einfügen)
 
 ### Änderungen:
-- Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen ✔
-- Menü Revamp
-- Gamestate GameOver anpassen ✔
-- Fog of War-Textur: Außengröße leicht erhöhen
-- Map: Horizontale Mauertextur einarbeiten
+- [x] Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen 
+- [ ] Menü Revamp
+- [x] Gamestate GameOver anpassen 
+- [ ] Fog of War-Textur: Außengröße leicht erhöhen
+- [ ] Map: Horizontale Mauertextur einarbeiten
+
 
 ### Grafiken:
-- Menü-Grafiken
-- InGame Menü-Grafiken
-- Blockgrafik
-- Fallanimation ✔ (noch richtige Grafiken einfügen)
+- [ ] Menü-Grafiken
+- [ ] InGame Menü-Grafiken
+- [ ] Blockgrafik
+- [ ] Fallgrafiken
 
 ### Links:
 /
@@ -31,18 +33,18 @@
 
 
 ### Struktur:
-- Speicherstände
+- [ ] Speicherstände
 
 ### neue Funktionen/Komponenten:
-- Bewegliche Mauern
-- Storyline
+- [ ] Bewegliche Mauern
+- [ ] Storyline
 
 ### Änderungen:
-- Hauptmenü anpassen zum Spiel laden
+- [ ] Hauptmenü anpassen zum Spiel laden
 
 ### Grafiken:
-- Maueranimation
-- Speicherstandgrafik/-menü
+- [ ] Maueranimation
+- [ ] Speicherstandgrafik/-menü
 
 ### Links:
 /
@@ -53,18 +55,18 @@
 
 
 ### Struktur:
-- 2. GameOver Gamestate + abstract GameOver Gamestate
+- [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
 
 ### neue Funktionen/Komponenten:
-- Fallen
-- Selbstrettung bei drohendem Tod
+- [ ] Fallen
+- [ ] Selbstrettung bei drohendem Tod
 
 ### Änderungen:
 /
 
 ### Grafiken:
-- Fallengrafiken und -animationen
-- Sterbeanimation
+- [ ] Fallengrafiken und -animationen
+- [ ] Sterbeanimation
 
 ### Links:
 /
@@ -75,24 +77,24 @@
 
 
 ### Struktur:
-- Inventar
-- Charakterübersicht/Werteübersicht
+- [ ] Inventar
+- [ ] Charakterübersicht/Werteübersicht
 
 ### neue Funktionen/Komponenten:
-- Gegner
-- Items (Potions und andere Verbrauchsgestände)
-- Equip (Waffen und andere Gebrauchsgegenstände)
+- [ ] Gegner
+- [ ] Items (Potions und andere Verbrauchsgestände)
+- [ ] Equip (Waffen und andere Gebrauchsgegenstände)
 
 ### Änderungen:
-- Spielerwerte
+- [ ] Spielerwerte
 
 ### Grafiken:
-- Gegnergrafiken und Bewegungsanimation
-- Spieler und Gegneranimationen: Kampfanimation
-- Itemgrafiken für Inventar (und Map)
+- [ ] Gegnergrafiken und Bewegungsanimation -> Out-Sourcing?
+- [ ] Spieler und Gegneranimationen: Kampfanimation
+- [ ] Itemgrafiken für Inventar (und Map)
 
 ### Links:
-- [Itemliste](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Itemliste)
+- [Itemliste](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Items)
 
 
 
@@ -100,14 +102,14 @@
 
 
 ### Struktur:
-- verschiedene Auflösungen unterstützen
+- [ ] verschiedene Auflösungen unterstützen
 
 ### neue Funktionen/Komponenten:
-- Rätsel
-- Spezialattacken Spieler
+- [ ] Rätsel
+- [ ] Spezialattacken Spieler
 
 ### Änderungen:
-- jedes Sprite skalierbar mit einem einzigen static float
+- [ ] jedes Sprite skalierbar mit einem einzigen static float
 
 ### Grafiken:
 /
@@ -118,5 +120,5 @@
 
 
 ## Zusatz/Fluffcontent:
-- spezielle Blöcke, die Abwechslung zu den normalen Blöcken bieten, auf irgendeine Weise verziert sind oder sich abheben
-- verschiedene Menühintergründe? (nur für InGame und Hauptmenü, sowie deren Unterseiten, nicht das Spiel selbst; alle im Winterthema)
+- [ ] spezielle Blöcke, die Abwechslung zu den normalen Blöcken bieten, auf irgendeine Weise verziert sind oder sich abheben
+- [ ] verschiedene Menühintergründe? (nur für InGame und Hauptmenü, sowie deren Unterseiten, nicht das Spiel selbst; alle im Winterthema)
