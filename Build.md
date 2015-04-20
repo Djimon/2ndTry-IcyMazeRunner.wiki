@@ -1,9 +1,5 @@
-Willkommen bei Maze Runner (Game).
-
-[How-To: Map-Vorlage zeichnen?](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Map-Vorlage-How-To%3F)
-
-* 
--
+ 
+- tp DO: update here!
 - To Do:
 
 - walkable fix
