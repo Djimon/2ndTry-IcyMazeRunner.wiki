@@ -13,7 +13,6 @@
 - Gamestate GameOver anpassen ✔
 - Fog of War-Textur: Außengröße leicht erhöhen
 - Map: Horizontale Mauertextur einarbeiten
-- Map: Switch-case nutzen
 
 ### Grafiken:
 - Menü-Grafiken
