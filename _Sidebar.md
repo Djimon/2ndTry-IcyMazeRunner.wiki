@@ -1,15 +1,15 @@
 # MazeRunner
  - Spiel
-    - Player
-    - Gegner
-    - Fallen
-    - Zustände
-    - Items
-    - Steuerung
+    - [Player](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Player)
+    - [Gegner](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Gegner)
+    - [Fallen](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Fallen)
+    - [Zustände](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Zustand)
+    - [Items](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Items)
+    - [Steuerung](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Steuerung)
  - Programmierung
-    - GameDesign
-    - LevelDesign
-    - Mechaniken
+    - [GameDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/GameDesign)
+    - [LevelDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
+    - [Mechaniken](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Mechaniken)
  - Versionierung
     - Update-Plan
     - aktueller Fortschritt
