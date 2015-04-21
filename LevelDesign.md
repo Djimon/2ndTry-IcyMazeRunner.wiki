@@ -1,4 +1,14 @@
-# How To Labyrinth-Maske malen
+## Level-Generator
+
+Wir verwenden hier einen Sprite-generator, der die Welt aus Einzel-Blöcken zusammen baut.
+Als Vorlage für jedes level dient eine Bitmap, die durch die Farbcodes, die Art der Blöcke definieren.
+So gelingt ein relativ einfaches und bildliches Level-Design auch für Leien (s. How-To Labyrinth-Maske)
+```
+Bsp: <insert Bild hier>
+
+```
+
+### How-To Labyrinth-Maske malen
 
 * der Stift:
 * 1x1 pixel größe des "pinsels"
@@ -8,4 +18,11 @@
 * -#ff0000: reinrot -> leerblock (durchsichtig -> Background)
 * -#00ff00: reingrün -> Spieler-Start-Positio
 * *-#0000ff: reinblau -> Ziel
+
+
+### Die Worldmap
+
+```
+<insert Bild hier>
+```
 
