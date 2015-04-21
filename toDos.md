@@ -4,4 +4,4 @@
  - Map + BeatCharts
 
 ### nützlich Tools:
- - FreeMind
+ - [FreeMind](http://freemind.sourceforge.net/wiki/index.php/Main_Page)
