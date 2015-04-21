@@ -13,3 +13,4 @@
  - Versionierung
     - [Update-Plan](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Update-Plan)
     - [aktueller Fortschritt](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/build)
+    - [Sonstige ToDo's](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/toDos)
