@@ -3,7 +3,7 @@
 Wir verwenden hier einen Sprite-generator, der die Welt aus Einzel-Blöcken zusammen baut.
 Als Vorlage für jedes level dient eine Bitmap, die durch die Farbcodes, die Art der Blöcke definieren.
 So gelingt ein relativ einfaches und bildliches Level-Design auch für Leien (s. How-To Labyrinth-Maske)
-
+Bsp.:
  ![Bsp.:](https://github.com/Djimon/2ndTry-IcyMazeRunner/blob/master/IcyMazeRunner/Texturen/Miscellaneous/bsp.jpg)
 
 ### How-To Labyrinth-Maske malen
@@ -19,8 +19,6 @@ So gelingt ein relativ einfaches und bildliches Level-Design auch für Leien (s.
 
 
 ### Die Worldmap
-
-```
-<insert Bild hier>
-```
+Alpha-Raw-Worldmap (Konzept)
+![WorldMap](https://raw.githubusercontent.com/Djimon/2ndTry-IcyMazeRunner/master/IcyMazeRunner/Texturen/Miscellaneous/WorldMap.jpg)
 
