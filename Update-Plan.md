@@ -20,7 +20,7 @@
 
 ### Grafiken:
 - [ ] Menü-Grafiken
-- [ ] InGame Menü-Grafiken
+- [x] InGame Menü-Grafiken
 - [ ] Blockgrafik
 - [ ] Fallgrafiken
 
