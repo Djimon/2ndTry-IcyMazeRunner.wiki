@@ -4,7 +4,7 @@
 
 
 ### Struktur:
-- [ ] InGame Menü
+- [x] InGame Menü (nur noch Anbindung an andere Klassen)
 
 ### neue Funktionen/Komponenten:
 - [x] Löcher im Boden, durch die man fällt und sofort stirbt 
@@ -15,7 +15,7 @@
 - [ ] Menü Revamp
 - [x] Gamestate GameOver anpassen 
 - [ ] Fog of War-Textur: Außengröße leicht erhöhen
-- [ ] Map: Horizontale Mauertextur einarbeiten
+- [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
 ### Grafiken:
