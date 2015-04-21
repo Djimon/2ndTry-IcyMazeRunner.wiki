@@ -12,8 +12,8 @@ Bsp.:
 * 1x1 pixel größe des "pinsels"
 * die Farben:
 * -#0000000 : reinweiß -> der Weg
-* -#ffffff: reinschwarz -> Mauer Vertikal
-* -#414141: grau -> Mauer Horizontal
+* -#ffffff: reinschwarz -> vertikale Mauer "Draufsicht"
+* -#414141: grau -> horizontale Mauer (wird immer gedeckelt durch eine Mauer "Draufsicht")
 * -#ff0000: reinrot -> leerblock (durchsichtig -> Background)
 * -#00ff00: reingrün -> Spieler-Start-Positio
 * *-#0000ff: reinblau -> Ziel
