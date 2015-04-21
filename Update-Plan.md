@@ -4,23 +4,23 @@
 
 
 ### Struktur:
-- [x] InGame Menü (nur noch Anbindung an andere Klassen)
+- [x] ~~InGame Menü~~ (nur noch Anbindung an andere Klassen)
 
 ### neue Funktionen/Komponenten:
-- [x] Löcher im Boden, durch die man fällt und sofort stirbt 
-- [x] Fallanimation  (noch richtige Grafiken einfügen)
+- [x] ~~Löcher im Boden, durch die man fällt und sofort stirbt~~ 
+- [x] ~~Fallanimation~~  (noch richtige Grafiken einfügen)
 
 ### Änderungen:
-- [x] Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen 
+- [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
 - [ ] Menü Revamp
-- [x] Gamestate GameOver anpassen 
+- [x] ~~Gamestate GameOver anpassen~~
 - [ ] Fog of War-Textur: Außengröße leicht erhöhen
 - [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
 ### Grafiken:
 - [ ] Menü-Grafiken
-- [x] InGame Menü-Grafiken
+- [x] ~~InGame Menü-Grafiken~~
 - [ ] Blockgrafik
 - [ ] Fallgrafiken
 
