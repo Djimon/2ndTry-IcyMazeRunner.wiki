@@ -6,13 +6,13 @@ _TBD_ : HP-Regeneration
 
 _TBD_ : kurzzeitig unbesiegbar
 
-_TBD_ : kurzzeitig schneller
+_TBD_ : kurzzeitig schneller (Helm?)
 
-_TBD_ : kurzzeitig möglich, über Löcher im Boden zu springen
+_TBD_ : kurzzeitig möglich, über Löcher im Boden zu springen (Stiefel?)
 
 _TBD_ : kurzzeitig stärkere Angriffe
 
-_TBD_ : kurzzeitig stärkere Verteidigung
+_TBD_ : kurzzeitig stärkere Verteidigung (Schild)
 
 _TBD_ : Wunde geheilt
 
