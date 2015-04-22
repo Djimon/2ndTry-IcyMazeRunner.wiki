@@ -16,7 +16,8 @@ Bsp.:
 * -#414141: grau -> horizontale Mauer (wird immer gedeckelt durch eine Mauer "Draufsicht")
 * -#ff0000: reinrot -> leerblock (durchsichtig -> Background)
 * -#00ff00: reingrün -> Spieler-Start-Positio
-* *-#0000ff: reinblau -> Ziel
+* -#0000ff: reinblau -> Ziel
+* -#ff6600: orange -> Löcher im Boden
 
 
 ### Die Worldmap
