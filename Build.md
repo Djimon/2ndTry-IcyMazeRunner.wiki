@@ -1,4 +1,4 @@
-![1](https://github.com/Djimon/2ndTry-IcyMazeRunner/blob/master/IcyMazeRunner/Patchnotes.txt)
+[https://github.com/Djimon/2ndTry-IcyMazeRunner/blob/master/IcyMazeRunner/Patchnotes.txt](Patchnotes)
 
 # Version 1.2.B001
 
