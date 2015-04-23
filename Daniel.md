@@ -10,5 +10,5 @@
 
 ### ToDo's
  - [ ] Maps zeichnen
- - [ ] Jump implementieren
- - [ ] Fall-Labyrinth
+ - [ ] Jump implementieren (Gravity)
+ - [ ] Fall-Labyrinth (Gravity)
