@@ -14,7 +14,7 @@
 - [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
 - [ ] Menü Revamp (Chris)
 - [x] ~~Gamestate GameOver anpassen~~
-- [ ] Fog of War-Textur: Außengröße leicht erhöhen (Chris)
+- [x] ~~Fog of War-Textur: view anpassen~~
 - [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
