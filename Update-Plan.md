@@ -57,6 +57,7 @@
 
 ### Struktur:
 - [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
+- [ ] Maus ausblenden
 
 ### neue Funktionen/Komponenten:
 - [ ] Fallen
