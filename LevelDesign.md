@@ -11,7 +11,7 @@ Bsp.:
 * der Stift:
 * 1x1 pixel größe des "pinsels"
 * die Farben:
-* -#0000000 : reinweiß -> der Weg
+* -#000000 : reinweiß -> der Weg
 * -#ffffff: reinschwarz -> vertikale Mauer "Draufsicht"
 * -#414141: grau -> horizontale Mauer (wird immer gedeckelt durch eine Mauer "Draufsicht")
 * -#ff0000: reinrot -> leerblock (durchsichtig -> Background)
