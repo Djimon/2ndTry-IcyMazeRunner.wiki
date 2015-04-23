@@ -3,7 +3,7 @@
 - setzt Player MovingSpeed runter
 
 ## Poisoned
-- vergiftet/ erkrkankt
+- vergiftet/ erkrankt
 - Damage over Time (DoT)
 - Gesamtschaden höcshtens 50% der maximalen Player-HP
 
