@@ -1,7 +1,9 @@
 ## Willkommen auf dem Mazerunner - Wiki!
 
 Entwickler-Team:
- - [Killian](https://github.com/Travellerer)
- - [Chris](https://github.com/Djimon)
- - [Daniel](https://github.com/b00n3r)
- - [Ron](https://github.com/Mortality042)
+ - [Killian](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Kilian)
+ - [Chris](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Chris)
+ - [Daniel](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Daniel) 
+ - [Ron](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Ron)
+
+
