@@ -1,4 +1,4 @@
-# [MazeRunner](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Maze)
+# [MazeRunner](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Home)
  - Spiel
     - [Player](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Player)
     - [Gegner](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Gegner)
