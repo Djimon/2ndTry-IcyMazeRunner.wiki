@@ -12,17 +12,17 @@
 
 ### Änderungen:
 - [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
-- [ ] Menü Revamp
+- [ ] Menü Revamp (Chris)
 - [x] ~~Gamestate GameOver anpassen~~
-- [ ] Fog of War-Textur: Außengröße leicht erhöhen
+- [ ] Fog of War-Textur: Außengröße leicht erhöhen (Chris)
 - [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
 ### Grafiken:
-- [ ] Menü-Grafiken
+- [ ] Menü-Grafiken (Chris)
 - [x] ~~InGame Menü-Grafiken~~
-- [ ] Blockgrafik
-- [ ] Fallgrafiken
+- [ ] Blockgrafik (Chris)
+- [ ] Fallgrafiken  (Out-Sourcing?)
 
 ### Links:
 /
@@ -37,7 +37,8 @@
 
 ### neue Funktionen/Komponenten:
 - [ ] Bewegliche Mauern
-- [ ] Storyline
+- [ ] Storyline (Chris et al)
+- [ ] Jump implementieren
 
 ### Änderungen:
 - [ ] Hauptmenü anpassen zum Spiel laden
@@ -60,6 +61,7 @@
 ### neue Funktionen/Komponenten:
 - [ ] Fallen
 - [ ] Selbstrettung bei drohendem Tod
+- [ ] Skills: Jump, Block, Heal, Fast, etc.
 
 ### Änderungen:
 /
@@ -78,7 +80,7 @@
 
 ### Struktur:
 - [ ] Inventar
-- [ ] Charakterübersicht/Werteübersicht
+- [ ] Charakterübersicht/Werteübersicht (Chris)
 
 ### neue Funktionen/Komponenten:
 - [ ] Gegner
