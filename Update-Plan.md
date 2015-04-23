@@ -84,6 +84,7 @@
 
 ### neue Funktionen/Komponenten:
 - [ ] Gegner
+- [ ] Gegner KI
 - [ ] Items (Potions und andere Verbrauchsgestände)
 - [ ] Equip (Waffen und andere Gebrauchsgegenstände)
 
