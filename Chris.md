@@ -14,3 +14,4 @@
  - [ ] Fog_of_War anpassen (Glitch beseitigen)
  - [ ] Maps zeichnen
  - [ ] Block-Texturen
+ - [ ] Sieg Textur skallieren
