@@ -9,3 +9,5 @@
 
 ### ToDo's
  - [ ] Maps zeichnen
+ - [ ] Jump implementieren
+ - [ ] Fall-Labyrinth
