@@ -1,6 +1,6 @@
 ### Über Mich
  - Projekte:
-   * Towerdefense (eingefroren)
+   * TowerDefense (eingefroren)
    * MazeRunner (in Entwicklung)
 
  - Wünsche/Ziele/Ideen:
