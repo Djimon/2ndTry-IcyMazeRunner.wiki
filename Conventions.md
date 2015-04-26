@@ -12,7 +12,7 @@
 
 ### Standart-Variablen
 1 stelliges großgeschriebenes Präfix zur Typbezeichnung + "_" vor Varaiblennamen in camelCase klein beginnend.
-- _I_VariablenName_ (integer)
-- _F_VariablenName_ (float)
-- _S_VariablenName_ (String)
-- _B_VariablenName_ (bool)
+- _I_variablenName_ (integer)
+- _F_variablenName_ (float)
+- _S_variablenName_ (String)
+- _B_variablenName_ (bool)
