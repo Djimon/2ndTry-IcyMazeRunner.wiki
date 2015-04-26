@@ -11,8 +11,8 @@
 - _bmVariablenName_ (Bitmap)
 
 ### Standart-Variablen
-1 stelliges großgeschriebenes Präfix zur Typbezeichnung vor Varaiblennamen in camelCase klein beginnend.
-- _IVariablenName_ (integer)
-- _FVariablenName_ (float)
-- _SVariablenName_ (String)
-- _BVariablenName_ (bool)
+1 stelliges großgeschriebenes Präfix zur Typbezeichnung + "_" vor Varaiblennamen in camelCase klein beginnend.
+- _I_VariablenName_ (integer)
+- _F_VariablenName_ (float)
+- _S_VariablenName_ (String)
+- _B_VariablenName_ (bool)
