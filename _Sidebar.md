@@ -11,6 +11,7 @@
     - [LevelDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
     - [Mechaniken](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Mechaniken)
     - [Grafik/Art](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Grafik)
+    - [Conventions](http://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Conventions)
  - Versionierung
     - [Update-Plan](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Update-Plan)
     - [aktueller Fortschritt](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/build)
