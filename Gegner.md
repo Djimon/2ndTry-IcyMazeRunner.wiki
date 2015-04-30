@@ -1,7 +1,7 @@
-### Vorschläge gegnertypen.
+### Vorschläge Gegnertypen.
  - Spinnen
  - Käfer
  - Wachen
  - Mumien / (Keine Zombies -> Klischee)
  - Katzen
- - Würmer (feste Position, aus boden kommend)
+ - Würmer (feste Position, aus Boden kommend)
