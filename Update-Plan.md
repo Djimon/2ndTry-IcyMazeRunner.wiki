@@ -5,6 +5,7 @@
 
 ### Struktur:
 - [x] ~~InGame Menü~~ (nur noch Anbindung an andere Klassen)
+     - [ ] Menü-Calls fixen (View/zugriff)
 
 ### neue Funktionen/Komponenten:
 - [x] ~~Löcher im Boden, durch die man fällt und sofort stirbt~~ 
