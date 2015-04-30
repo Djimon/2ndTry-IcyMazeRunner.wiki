@@ -23,10 +23,10 @@
 - [ ] Menü-Grafiken (Chris)
 - [x] ~~InGame Menü-Grafiken~~
 - [ ] Blockgrafik (Chris)
-- [ ] Fallgrafiken  (Out-Sourcing?)
+- [ ] Fallgrafiken/Animation (Out-Sourcing?)
 
 ### Links:
-/
+ - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
 
 
 
@@ -35,6 +35,7 @@
 
 ### Struktur:
 - [ ] Speicherstände
+- [ ] Maus ausblenden
 
 ### neue Funktionen/Komponenten:
 - [ ] Bewegliche Mauern
@@ -49,7 +50,7 @@
 - [ ] Speicherstandgrafik/-menü
 
 ### Links:
-/
+- [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
 
 
 
@@ -58,7 +59,11 @@
 
 ### Struktur:
 - [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
-- [ ] Maus ausblenden
+- [ ] GUI implementieren
+    - [ ] "Kompass"
+    - [ ]  HP
+    - [ ] Skills/Items
+
 
 ### neue Funktionen/Komponenten:
 - [ ] Fallen
@@ -69,11 +74,11 @@
 /
 
 ### Grafiken:
-- [ ] Fallengrafiken und -animationen
 - [ ] Sterbeanimation
+- [ ] GUI - Grafiken
 
 ### Links:
-/
+- [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
 
 
 
@@ -100,7 +105,7 @@
 
 ### Links:
 - [Itemliste](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Items)
-
+- [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
 
 
 ## Update 6:
