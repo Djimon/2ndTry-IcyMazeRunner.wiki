@@ -4,7 +4,7 @@
 
 
 ### Struktur:
-- [x] ~~InGame Menü~~ (nur noch Anbindung an andere Klassen)
+- [x] ~~InGame Menü~~ 
      - [ ] Menü-Calls fixen (View/zugriff)
 
 ### neue Funktionen/Komponenten:
