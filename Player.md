@@ -1,3 +1,20 @@
+# Ausrüstung
+
+### Permabuffs durch (Rüstung/Items)
+ - Mehr Leben
+ - schneller
+ - Widerstand (gg. DoT)
+
+# Skills
+
+### Temporäre Skills
+ - Jump
+ - faster
+ - heal
+ - block/refelct
+ - Sieht Geheimgänge
+ - StarMode (unempfindlich gg. direkten Schaden)
+
 # Arten des Todes
 
 ## Falltod
