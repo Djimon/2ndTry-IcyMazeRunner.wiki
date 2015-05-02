@@ -10,5 +10,5 @@
 
 ### ToDo's
  - [ ] [Maps zeichnen](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
- - [ ] Jump implementieren (Gravity)
- - [ ] Fall-Labyrinth (Gravity)
+ - [ ] Speicherstände
+ - [ ] Jump implementieren 
