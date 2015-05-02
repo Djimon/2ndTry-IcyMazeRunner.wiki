@@ -5,7 +5,7 @@
 
 ### Struktur:
 - [x] ~~InGame Menü~~ 
-     - [ ] Menü-Calls fixen (View/zugriff)
+     - [x] Menü-Calls fixen (View/zugriff)
 
 ### neue Funktionen/Komponenten:
 - [x] ~~Löcher im Boden, durch die man fällt und sofort stirbt~~ 
@@ -15,12 +15,12 @@
 - [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
 - [x] ~~Gamestate GameOver anpassen~~
 - [x] ~~Fog of War-Textur: view anpassen~~
-- [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
+- [x] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
 ### Grafiken:
 - [x] ~~InGame Menü-Grafiken~~
-- [ ] Blockgrafik (Chris)
+- [x] Blockgrafik (Chris)
 
 ### Links:
  - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
@@ -91,6 +91,7 @@
 ### Struktur:
 - [ ] (Inventar) Skills GUI
 - [ ] Charakterübersicht/Werteübersicht (Chris)
+- [ ] Optionen/Steuerung-Übersicht erweitern (Musik/Sounds jeweils einzeln ein/abstellbar bzw. per Regler zu steuern)
 
 ### neue Funktionen/Komponenten:
 - [ ] Gegner
