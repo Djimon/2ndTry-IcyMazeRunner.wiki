@@ -10,13 +10,22 @@
 
 ## Namensvorschläge
 ### Player-Konzentriert
-´´´´
+````
  - Bsp: Johnnys Abenteuer
-´´´´
+````
 
 ### Gameplay-Konzentriert
- - Bsp.: MazeRunner
+```` 
+- Bsp.: MazeRunner
+````
  - Legend of the Lord of the Tribute of Mazeception  ("LotLotToM")
 
 ### Geschichten-Konzentriert
+````
  - Bsp: Sturm der Zeit (wtf??)
+````
+ - Seelenfänger
+
+
+
+
