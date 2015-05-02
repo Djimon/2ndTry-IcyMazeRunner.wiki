@@ -10,7 +10,10 @@
 
 ### ToDo's
  - [ ] Mainmenü revamp
+ - [ ] Story
+ - [ ] "unsichtbare" Mauer
+ - [ ] Amdin-Mode
+ - [ ] GUI 
  - [ ] Skills + Cooldown
  - [ ] Maps zeichnen
- - [ ] Block-Texturen (Falle)
  - [ ] Skallieren
