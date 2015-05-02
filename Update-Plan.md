@@ -32,12 +32,12 @@
 
 ### Struktur:
 - [ ] Speicherstände
-- [ ] Maus ausblenden
+- [ ] Lebensanzeige
+- [ ] Admin-Mode
 
 ### neue Funktionen/Komponenten:
-- [ ] Bewegliche Mauern
+- [ ] Bewegliche Mauern || geheime !Mauer
 - [ ] Storyline (Chris et al)
-- [ ] Jump implementieren
 
 ### Änderungen:
 - [ ] Menü Revamp (Chris)
@@ -62,12 +62,14 @@
     - [ ] "Kompass"
     - [ ]  HP
     - [ ] Skills/Items
-
+- [ ] Gegner-interface
 
 ### neue Funktionen/Komponenten:
 - [ ] Fallen
 - [ ] Selbstrettung bei drohendem Tod
+- [ ] Movable Mauer
 - [ ] Skills: Jump, Block, Heal, Fast, etc.
+- [ ] Zustände
 
 ### Änderungen:
 /
@@ -87,7 +89,7 @@
 
 
 ### Struktur:
-- [ ] Inventar
+- [ ] (Inventar) Skills GUI
 - [ ] Charakterübersicht/Werteübersicht (Chris)
 
 ### neue Funktionen/Komponenten:
@@ -117,7 +119,6 @@
 
 ### neue Funktionen/Komponenten:
 - [ ] Rätsel
-- [ ] Spezialattacken Spieler
 
 ### Änderungen:
 - [ ] jedes Sprite skalierbar mit einem einzigen static float
