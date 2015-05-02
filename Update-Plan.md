@@ -13,17 +13,14 @@
 
 ### Änderungen:
 - [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
-- [ ] Menü Revamp (Chris)
 - [x] ~~Gamestate GameOver anpassen~~
 - [x] ~~Fog of War-Textur: view anpassen~~
 - [ ] Map: Horizontale Mauertextur einarbeiten (folgt)
 
 
 ### Grafiken:
-- [ ] Menü-Grafiken (Chris)
 - [x] ~~InGame Menü-Grafiken~~
 - [ ] Blockgrafik (Chris)
-- [ ] Fallgrafiken/Animation (Out-Sourcing?)
 
 ### Links:
  - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
@@ -43,11 +40,13 @@
 - [ ] Jump implementieren
 
 ### Änderungen:
+- [ ] Menü Revamp (Chris)
 - [ ] Hauptmenü anpassen zum Spiel laden
 
 ### Grafiken:
 - [ ] Maueranimation
 - [ ] Speicherstandgrafik/-menü
+- [ ] Menü-Grafiken (Chris)
 
 ### Links:
 - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
@@ -76,6 +75,8 @@
 ### Grafiken:
 - [ ] Sterbeanimation
 - [ ] GUI - Grafiken
+- [ ] Player/Gegner Grafik /Animation (Out-Sourcing?)
+
 
 ### Links:
 - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
