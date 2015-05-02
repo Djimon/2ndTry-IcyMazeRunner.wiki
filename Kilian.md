@@ -10,3 +10,4 @@
 
 ### ToDo's
  - [ ] [Maps zeichnen](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
+ - [ ] Fallen
