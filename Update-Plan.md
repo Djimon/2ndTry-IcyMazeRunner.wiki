@@ -1,32 +1,5 @@
 #Zeitplan für neue Spielkomponenten, Spielfunktionen, Spielstrukturen und Änderungen
 
-## Update 2:
-
-
-### Struktur:
-- [x] ~~InGame Menü~~ 
-     - [x] Menü-Calls fixen (View/zugriff)
-
-### neue Funktionen/Komponenten:
-- [x] ~~Löcher im Boden, durch die man fällt und sofort stirbt~~ 
-- [x] ~~Fallanimation~~  (noch richtige Grafiken einfügen)
-
-### Änderungen:
-- [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
-- [x] ~~Gamestate GameOver anpassen~~
-- [x] ~~Fog of War-Textur: view anpassen~~
-- [x] Map: Horizontale Mauertextur einarbeiten (folgt)
-
-
-### Grafiken:
-- [x] ~~InGame Menü-Grafiken~~
-- [x] Blockgrafik (Chris)
-
-### Links:
- - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
-
-
-
 ## Update 3:
 
 
@@ -135,3 +108,30 @@
 ## Zusatz/Fluffcontent:
 - [ ] spezielle Blöcke, die Abwechslung zu den normalen Blöcken bieten, auf irgendeine Weise verziert sind oder sich abheben
 - [ ] verschiedene Menühintergründe? (nur für InGame und Hauptmenü, sowie deren Unterseiten, nicht das Spiel selbst; alle im Winterthema)
+
+#DONE:
+## Update 2:
+
+
+### Struktur:
+- [x] ~~InGame Menü~~ 
+     - [x] Menü-Calls fixen (View/zugriff)
+
+### neue Funktionen/Komponenten:
+- [x] ~~Löcher im Boden, durch die man fällt und sofort stirbt~~ 
+- [x] ~~Fallanimation~~  (noch richtige Grafiken einfügen)
+
+### Änderungen:
+- [x] ~~Möglichkeit, das Winterthema in ein Sommerthema zu ändern, entfernen~~
+- [x] ~~Gamestate GameOver anpassen~~
+- [x] ~~Fog of War-Textur: view anpassen~~
+- [x] Map: Horizontale Mauertextur einarbeiten (folgt)
+
+
+### Grafiken:
+- [x] ~~InGame Menü-Grafiken~~
+- [x] Blockgrafik (Chris)
+
+### Links:
+ - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
+
