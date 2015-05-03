@@ -62,7 +62,7 @@
 
 
 ### Struktur:
-- [ ] (Inventar) Skills GUI
+- [ ] Inventar/ Skills GUI
 - [ ] Charakterübersicht/Werteübersicht (Chris)
 - [ ] Optionen/Steuerung-Übersicht erweitern (Musik/Sounds jeweils einzeln ein/abstellbar bzw. per Regler zu steuern)
 
