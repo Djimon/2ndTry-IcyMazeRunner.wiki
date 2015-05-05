@@ -19,6 +19,8 @@ Bsp: Johnnys Abenteuer
 Bsp.: MazeRunner
 ````
  - Legend of the Lord of the Tribute of Mazeception  ("LotLotToM")
+ - maze master
+ - MazeTower
 
 ### Geschichten-Konzentriert
 ````
