@@ -10,7 +10,7 @@
 - _mVariablenName_ (Map)
 - _bmVariablenName_ (Bitmap)
 
-### Standart-Variablen
+### Standard-Variablen
 1 stelliges großgeschriebenes Präfix zur Typbezeichnung + "_" vor Varaiblennamen in camelCase klein beginnend.
 - _I_variablenName_ (integer)
 - _F_variablenName_ (float)
