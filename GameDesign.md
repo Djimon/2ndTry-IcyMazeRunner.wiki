@@ -20,7 +20,7 @@ kein instant-tot, sondern 3 Leben? (→ statt Rewind; platzhalter)
 Durch pausieren des Spiels + Cutscene.
 Beispiel-Rohling
 
-Tutotial + Level 1:
+Tutorial + Level 1:
  * Johnny muss nur den richtigen Weg finden
 
 Level 2-5:
