@@ -24,3 +24,7 @@ Bsp.:
 Alpha-Raw-Worldmap (Konzept)
 ![WorldMap](https://raw.githubusercontent.com/Djimon/2ndTry-IcyMazeRunner/master/IcyMazeRunner/Texturen/Miscellaneous/WorldMap.jpg)
 
+### Mauer
+
+* Busch
+* Stacheln
