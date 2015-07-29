@@ -1,4 +1,5 @@
  - Bonus-Map: "Kuh-Level"  (Q-Level)
+ - Rätsel: parallel möglich, via inventar auswählbar (schatulle mit öffnugnsmechanik)
  - Jump-Scares
  - Random-Port-Trolling
   - Randoem-switch:
