@@ -2,12 +2,12 @@
  - Jump-Scares
  - Random-Port-Trolling
   - Randoem-switch:
-     -0: port
-     -1: 20 sek  +re-random
-     -2: 30 sek  +re-random
-     -3: 40 sek  +re-random
-     -5: 10 sek  +re-random
-     -6:  5 sek  +re-random
+     - 0: port
+     - 1: 20 sek  +re-random
+     - 2: 30 sek  +re-random
+     - 3: 40 sek  +re-random
+     - 5: 10 sek  +re-random
+     - 6:  5 sek  +re-random
  - Kopf-Tastatur - abfangen? -> achievement
  - Patchnotes in Dialogbox im Mainmenü
  - kein anfang: ins geschehen werfen
