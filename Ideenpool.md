@@ -3,6 +3,9 @@
  - Random-Port-Trolling
  - Kopf-Tastatur - abfangen? -> achievement
  - Patchnotes in Dialogbox im Mainmenü
+ - kein anfang: ins geschehen werfen
+ - map brennt hinter einem ab (zeitlimit: ersten 3-4 maps?)
+ - "Nimbus" (unendlich generiertes labyrinth ohne ziel) -> Achievement nach 120min
  - EasterEggs: 
    * "HP7 weiß"
    * Zitate (PADDG, Monty Python, etc.)
