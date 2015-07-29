@@ -1,4 +1,4 @@
- - Bonus-Map: "Kuh-Level"
+ - Bonus-Map: "Kuh-Level"  (Q-Level)
  - Jump-Scares
  - Random-Port-Trolling
   - Randoem-switch:
@@ -15,7 +15,7 @@
  - "Nimbus" (unendlich generiertes labyrinth ohne ziel) -> Achievement nach 120min
  - EasterEggs: 
    * "HP7 weiß"
-   * Zitate (PADDG, Monty Python, etc.)
+   * Zitate (PADDG, Monty Python, bekannte spiele parodieren, etc.)
    * Acagamics 
 
 ## Namensvorschläge
