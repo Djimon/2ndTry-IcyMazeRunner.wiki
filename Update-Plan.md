@@ -34,7 +34,7 @@
 - [ ] GUI implementieren
     - [ ] "Kompass"
     - [ ]  HP
-    - [ ] Skills/Items
+    - [ ] Skills/Items (Skills Cooldown, ab level freigeschalten)
 - [ ] Gegner-interface
 
 ### neue Funktionen/Komponenten:
@@ -64,12 +64,11 @@
 ### Struktur:
 - [ ] Inventar/ Skills GUI
 - [ ] Charakterübersicht/Werteübersicht (Chris)
-- [ ] Optionen/Steuerung-Übersicht erweitern (Musik/Sounds jeweils einzeln ein/abstellbar bzw. per Regler zu steuern)
+
 
 ### neue Funktionen/Komponenten:
 - [ ] Gegner
 - [ ] Gegner KI
-- [ ] Items (Potions und andere Verbrauchsgestände)
 - [ ] Equip (Waffen und andere Gebrauchsgegenstände)
 
 ### Änderungen:
@@ -90,6 +89,7 @@
 
 ### Struktur:
 - [ ] verschiedene Auflösungen unterstützen
+- [ ] Optionen/Steuerung-Übersicht erweitern (Musik/Sounds jeweils einzeln ein/abstellbar bzw. per Regler zu steuern)
 
 ### neue Funktionen/Komponenten:
 - [ ] Rätsel
@@ -134,4 +134,3 @@
 
 ### Links:
  - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
-
