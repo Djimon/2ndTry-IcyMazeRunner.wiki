@@ -13,7 +13,7 @@
 - [ ] Storyline (Chris et al)
 
 ### Änderungen:
-- [ ] Menü Revamp (Chris)
+- [X] Menü Revamp (Chris)
 - [ ] Hauptmenü anpassen zum Spiel laden
 
 ### Grafiken:
