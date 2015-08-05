@@ -9,7 +9,7 @@
 * Level  1:  30 Leben (HP), 0 Rüstung(R), keine skillz
 * Level  4:  30 HP,  0 R| - Jump
 * Level  6:  50 HP,  0 R| - Jump
-* Level  8:  50 HP, 10 R| - Jump
+* Level  8:  50 HP,  0 R| - Jump, Block
 * Level 10:  50 HP, 10 R| - Jump, Block
 * Level 13:  75 HP, 10 R| - Jump, Block
 * Level 16:  75 HP, 10 R| - Jump, Block, Heal
