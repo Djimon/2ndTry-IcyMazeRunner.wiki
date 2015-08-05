@@ -12,7 +12,6 @@
  - [ ] Mainmenü revamp
  - [ ] Story
  - [ ] "unsichtbare" Mauer
- - [ ] Amdin-Mode
  - [ ] GUI 
  - [ ] Skills + Cooldown
  - [ ] Maps zeichnen
