@@ -13,7 +13,7 @@
 - [ ] Storyline (Chris et al)
 
 ### Änderungen:
-- [X] Menü Revamp (Chris)
+- [X] ~~~ Menü Revamp (Chris) ~~~
 - [ ] Hauptmenü anpassen zum Spiel laden
 
 ### Grafiken:
@@ -32,7 +32,7 @@
 ### Struktur:
 - [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
 - [ ] GUI implementieren
-    - [x] "Kompass"
+    - [x] ~~~ "Kompass" ~~~
     - [ ]  HP
     - [ ] Skills/Items (Skills Cooldown, ab level freigeschalten)
 - [ ] Gegner-interface
@@ -49,7 +49,7 @@
 
 ### Grafiken:
 - [ ] Sterbeanimation
-- [x] GUI - Grafiken
+- [x] ~~~ GUI - Grafiken ~~~
 - [ ] Player/Gegner Grafik /Animation (Out-Sourcing?)
 
 
