@@ -6,7 +6,7 @@
 ### Struktur:
 - [ ] Speicherstände
 - [ ] Lebensanzeige
-- [ ] Admin-Mode
+- [ ] Admin-Mode (C+P)
 
 ### neue Funktionen/Komponenten:
 - [ ] Bewegliche Mauern || geheime !Mauer
@@ -32,7 +32,7 @@
 ### Struktur:
 - [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
 - [ ] GUI implementieren
-    - [ ] "Kompass"
+    - [x] "Kompass"
     - [ ]  HP
     - [ ] Skills/Items (Skills Cooldown, ab level freigeschalten)
 - [ ] Gegner-interface
@@ -49,7 +49,7 @@
 
 ### Grafiken:
 - [ ] Sterbeanimation
-- [ ] GUI - Grafiken
+- [x] GUI - Grafiken
 - [ ] Player/Gegner Grafik /Animation (Out-Sourcing?)
 
 
@@ -68,7 +68,7 @@
 
 ### neue Funktionen/Komponenten:
 - [ ] Gegner
-- [ ] Gegner KI
+- [ ] Gegner KI (Ron)
 - [ ] Equip (Waffen und andere Gebrauchsgegenstände)
 
 ### Änderungen:
