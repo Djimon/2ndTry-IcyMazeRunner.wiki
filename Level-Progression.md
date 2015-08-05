@@ -7,7 +7,7 @@
 - es fühlt sich mehr als Belohnung an, als wenn ich jedes Level besser werde (Spieler gewöhnt sich schnell an Belohnung) 
 
 * Level  1:  30 Leben (HP), 0 Rüstung(R), keine skillz
- Level  4:  30 HP,  0 R| - Jump
+* Level  4:  30 HP,  0 R| - Jump
 * Level  6:  50 HP,  0 R| - Jump
 * Level  8:  50 HP, 10 R| - Jump
 * Level 10:  50 HP, 10 R| - Jump, Block
