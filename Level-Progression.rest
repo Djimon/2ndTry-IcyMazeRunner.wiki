@@ -17,3 +17,5 @@
 * Level 22:  75 HP, 20 R| - Jump, Block, Heal, Speed
 * Level 25: 100 HP, 20 R| - Jump, Block, Heal, Speed
 * Level 30: 100 HP, 30 R| - Jump, Block, Heal, Speed, Special
+
+Jump und Speed eventuell tauschen.
