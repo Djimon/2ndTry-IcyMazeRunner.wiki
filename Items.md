@@ -24,6 +24,7 @@ _TBD_ : Fackel --> größere Sichtweite/Fog of War
 
 _TBD_ : Holzplanke, zum Verdecken und Überqueren von Löchern im Boden
 
+
 ## Gebrauchsgegenstände (verschiedene Stufen+Namen)
 
 _Schwert_ : Nahkampfwaffe
@@ -35,3 +36,11 @@ _Messer_ (?) : Nahkampfwaffe, weniger Schaden als Schwert, aber schnellere/häuf
 _Axt_ (?) : Nahkampfwaffe, mehr Schaden als Schwert, aber langsamer
 
 _Rüstung_ : Rüstung
+
+## Sammelgegenstände und Sonstiges
+
+ - Rätsel (Teillösungen)
+ - Codewörter -Schnipsel
+ - Schrott (achievement?)
+ - Schlüssel
+ - Briefe (Story?)
