@@ -28,3 +28,4 @@ Alpha-Raw-Worldmap (Konzept)
 
 * Busch
 * Stacheln
+* felsen
