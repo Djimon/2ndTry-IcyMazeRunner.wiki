@@ -1,4 +1,5 @@
  - Bonus-Map: "Kuh-Level"  (Q-Level)
+ - Schrott finden/einsammeln -> erste "Waffe" : Schrott werfen
  - Rätsel: parallel möglich, via inventar auswählbar (schatulle mit öffnugnsmechanik)
  - Jump-Scares
  - Random-Port-Trolling
