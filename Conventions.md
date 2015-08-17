@@ -1,8 +1,8 @@
 ## Code-Conventions
 
 ### Format-Vorgaben
- - je Zeile nur 1 Anweisung ("{" und "}" zählen jeweils als eine Anweisung; "else" ist eine anweisung, anach immer enter)
- - wenn eine Klammerng {} länger als 10 Zeilen wird die schließende Klammer kommntiert (z.B: "// end if(true)" , "//end class(player)) ; das erleichtert die Lesbarkeit um einiges.
+ - je Zeile nur 1 Anweisung ("{" und "}" zählen jeweils als eine Anweisung; "else" ist eine anweisung, danach immer enter)
+ - wenn eine Klammerng {} länger als 10 Zeilen ist, wird die schließende Klammer kommntiert (z.B: "// end if(true)" , "//end class(player)) ; das erleichtert die Lesbarkeit um einiges.
  - zugehörige Codefragmente sind durch Einrücken deutlich zu machen (z.B.: nach "if(bedingung)" oder "else" ist in der nächsten Zeile einzurücken, gilt rekursiv -> merhfachverschachtelung)
 
 ### Klassen-Variablen
