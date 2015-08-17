@@ -12,6 +12,7 @@
     - [LevelDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
     - [Level-Progression](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Level-Progression)
     - [Mechaniken](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Mechaniken)
+    - [Multithreading](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Multithreading)
     - [Grafik/Art](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Grafik)
     - [Conventions](http://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Conventions)
  - Versionierung
