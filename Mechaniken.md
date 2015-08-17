@@ -4,6 +4,7 @@
 - Speed (erhöht Laufgeschwindigkeit für eine feste Dauer)
 - Heal (heilt einen gewissen %-Satz der HP, hebt 1 zustand auf)
 - Block (blockt den nächsten angriff, kann selber nicht angreifen)
+- Attack/ AoE (teilt schaden aus)
 - See (zeigt kurze Zeit verdeckte geheimgänge)
 - Safe* (Selbstrettung, wenn HP au 0 sinkt)
 
