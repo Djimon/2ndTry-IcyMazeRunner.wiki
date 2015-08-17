@@ -3,7 +3,7 @@
 ### Permabuffs durch (Rüstung/Items)
  - Mehr Leben
  - schneller
- - Widerstand (gg. DoT)
+ - Widerstand "Immunsystem" (gg. DoT)
 
 # Skills
 
