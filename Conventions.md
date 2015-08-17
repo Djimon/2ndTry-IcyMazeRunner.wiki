@@ -24,10 +24,11 @@
 
 ### Kommentieren
 
-- Kommentare, die Funktionen/variablen eklrären sind mit "/summary" einzupflegen
-- übergebene Parameter sind mit "/param" zu erklären
+- Kommentare, die Funktionen/variablen eklrären sind mit "summary" einzupflegen (nur WAS; das "wie" ist bei sauberem Code selbsterklärend ;) )
+- übergebene Parameter sind mit "param" zu erklären
+- wichtig dabei sind die 3 ///  -> Beispiel:
 
  * /// \<summary\> 
- * /// kurze sinnvolle Beschrebung (nur WAS; das "wie" sollte sauberer Code für sich erklären). 
+ * /// kurze sinnvolle Beschrebung. 
  * /// \</summary\> 
  * /// \<param name="_uebergabeParameter"\> Was, woher?. \</param\> 
