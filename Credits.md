@@ -8,7 +8,7 @@
  - Kilian
 
 ### Menü Design
- - Chris
+ - Chris, Ron?
 
 ### Kampfsystem
  - Kilian, Ron?
