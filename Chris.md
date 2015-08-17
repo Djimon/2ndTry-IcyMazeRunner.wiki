@@ -5,13 +5,13 @@
    * MazeRunner (in Entwicklung)
 
  - Wünsche/Ziele/Ideen:
+   * ein stimmiges, künmstlerisches gesamtwerk
    * GameAward 2015 :-P
 
 
 ### ToDo's
  - [ ] Mainmenü revamp
  - [ ] Story
- - [ ] "unsichtbare" Mauer
  - [ ] GUI 
  - [ ] Skills + Cooldown
  - [ ] Maps zeichnen
