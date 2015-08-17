@@ -10,5 +10,5 @@
 ### ToDo's
  - [ ] [Maps zeichnen](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
  - [ ] Speicherstände
- - [ ] Jump implementieren
+ - [ ] Inventar/Charackterübersicht
  - [ ] Gegner - KI
