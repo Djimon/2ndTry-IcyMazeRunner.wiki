@@ -35,6 +35,11 @@
 
 # Special Thanks
 
+### Facts
+ - using: C# and SFML2.0
+ - Lines of Code: over 9000!!
+ - Hours of Coding: ca. 2
+
 ### What Ever
  - AcaGamics
  - FIN
