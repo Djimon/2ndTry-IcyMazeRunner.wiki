@@ -5,13 +5,13 @@
 
 ### Level Design
  - Chris
- - kilian
+ - Kilian
 
 ### Menü Design
  - Chris
 
 ### Kampfsystem
- - kilian, Ron?
+ - Kilian, Ron?
 
 ### KI
  - Ron
