@@ -1,8 +1,9 @@
  - Bonus-Map: "Kuh-Level"  (Q-Level)
+ - zur Selbstrettung: Balken füllen via Button-mashing (z.B. 20 mal Space in 3 sek.)
  - Schrott finden/einsammeln -> erste "Waffe" : Schrott werfen
  - Rätsel: parallel möglich, via inventar auswählbar (schatulle mit öffnugnsmechanik)
  - Jump-Scares
- - Random-Port-Trolling
+ - Random-Port-Trolling (new thread))
   - Randoem-switch:
      - 0: port
      - 1: 20 sek  +re-random
