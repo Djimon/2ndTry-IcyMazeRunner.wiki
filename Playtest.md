@@ -1,6 +1,7 @@
 ### Umgebung:
 - zentrale Playtest in einem Raum bis zu (3 Glecihzeitig)
 - nur zugucken, keine Fragen beantworten.
+- 2 Gruppen (1 - mit Programmierkenntnissen, 2 - Freunde, Familie Casual-Gamer)
 
 ### Setting:
  - A: intro -> tut-level -> level 1-5?
