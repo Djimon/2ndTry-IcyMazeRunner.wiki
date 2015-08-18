@@ -7,6 +7,7 @@
     - [Items](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Items)
     - [Steuerung](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Steuerung)
     - [Ideenpool (unsortiert)](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Ideenpool)
+    - [Achievements](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Achievements)
  - Programmierung
     - [GameDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/GameDesign)
     - [LevelDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
