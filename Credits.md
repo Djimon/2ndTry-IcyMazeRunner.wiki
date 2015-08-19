@@ -35,10 +35,26 @@
 
 # Special Thanks
 
+### Einflüsse
+ - Ori and the Blind Forest
+ - Life is Strange
+ - Grim Tales
+ - GuildWars
+ - 
+
 ### Facts
  - using: C# and SFML2.0
  - Lines of Code: over 9000!!
  - Hours of Coding: ca. 2
+
+### Playtests:
+ - kevin
+ - torben-hendrik
+ - jeremy-pascal
+ - ondo
+ - chantal
+ - samanta
+ - zerafina
 
 ### What Ever
  - AcaGamics
