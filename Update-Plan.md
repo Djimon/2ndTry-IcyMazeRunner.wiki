@@ -4,17 +4,20 @@
 
 
 ### Struktur:
-- [ ] Speicherstände
-- [ ] Lebensanzeige
-- [ ] Admin-Mode (C+P)
+- [ ] Speicherstände + testen (Ron)
+- [ ] Lebensanzeige (Chris) 
+- [ ] Admin-Mode/Cheat-Console (C+P)
+
 
 ### neue Funktionen/Komponenten:
-- [ ] Bewegliche Mauern || geheime !Mauer
-- [ ] Storyline (Chris et al)
+- [ ] Bewegliche Mauern || geheime Mauer (Kilian)
+- [ ] Storyline Struktur (Chris et al)
+- [ ] Gegner-interface (Name, lebensbalken) (Chris)
 
 ### Änderungen:
 - [X] ~~Menü Revamp (Chris)~~
-- [ ] Hauptmenü anpassen zum Spiel laden
+- [x] ~~Kompass Zielvektor bestimmung verbessern~~ (Chris)
+- [ ] Hauptmenü anpassen zum Spiel laden (chris)
 
 ### Grafiken:
 - [ ] Maueranimation
@@ -31,18 +34,19 @@
 
 ### Struktur:
 - [ ] 2. GameOver Gamestate + abstract GameOver Gamestate
-- [ ] GUI implementieren
+- [ ] GUI implementieren (Chris)
     - [x] ~~"Kompass"~~
     - [ ]  HP
     - [ ] Skills/Items (Skills Cooldown, ab level freigeschalten)
 - [ ] Gegner-interface
 
 ### neue Funktionen/Komponenten:
-- [ ] Fallen
-- [ ] Selbstrettung bei drohendem Tod
-- [ ] Movable Mauer
-- [ ] Skills: Jump, Block, Heal, Fast, etc.
-- [ ] Zustände
+- [ ] Pop-Up Notifier (Chris)
+- [ ] Fallen (Kilian)
+- [ ] Selbstrettung bei drohendem Tod (Kilian)
+- [ ] Movable Mauer (Kilian)
+- [ ] Skills: Jump, Block, Heal, Fast, etc. (Kilian, Chris)
+- [ ] Zustände (kilian)
 
 ### Änderungen:
 /
@@ -62,14 +66,15 @@
 
 
 ### Struktur:
-- [ ] Inventar/ Skills GUI
+- [ ] Inventar/ Skills GUI (Chris)
 - [ ] Charakterübersicht/Werteübersicht (Chris)
 
 
 ### neue Funktionen/Komponenten:
-- [ ] Gegner
+- [ ] Gegner (Chris, Ron)
 - [ ] Gegner KI (Ron)
-- [ ] Equip (Waffen und andere Gebrauchsgegenstände)
+- [ ] Schadensmethoden (Ron)
+- [ ] Equip (Waffen und andere Gebrauchsgegenstände) (Kilian)
 
 ### Änderungen:
 - [ ] Spielerwerte
@@ -83,6 +88,15 @@
 - [Itemliste](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Items)
 - [Animations-tool](http://www.brashmonkey.com/download_spriter.htm)
 
+## Play-Tests:
+ - Teilnehmer:
+    - [ ] Name hier
+    - [ ] name hier 
+    - [ ] name Hier
+
+- Auswertung:
+- Änderungen:
+- Bugs:
 
 ## Update 6:
 
@@ -90,15 +104,20 @@
 ### Struktur:
 - [ ] verschiedene Auflösungen unterstützen
 - [ ] Optionen/Steuerung-Übersicht erweitern (Musik/Sounds jeweils einzeln ein/abstellbar bzw. per Regler zu steuern)
+- [ ] Objekte finden und einsammeln
 
 ### neue Funktionen/Komponenten:
-- [ ] Rätsel
+- [ ] Rätselsystem
+- [ ] Rätselmaps
+- [ ] EasterEggs einbauen
 
 ### Änderungen:
 - [ ] jedes Sprite skalierbar mit einem einzigen static float
+- [ ] Achievements abfangen (handler, lists?)
+- [ ] Maplevelbasiertes speichern (charackter-Stats, map, skills) + inventar + time + achivementhandler
 
 ### Grafiken:
-/
+- [ ] Itemss/ Objekte
 
 ### Links:
 /
