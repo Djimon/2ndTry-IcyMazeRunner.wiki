@@ -1,1 +1,1 @@
-© by 2ndTry-Team 2014/2015
+© by 2ndTry-Team 2014- now
