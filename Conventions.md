@@ -14,6 +14,7 @@
 - _vVariablenName_ (View)
 - _mVariablenName_ (Map)
 - _bmVariablenName_ (Bitmap)
+- _eVariablenName_ (Enemy)
 
 ### Standard-Variablen
 1 stelliges großgeschriebenes Präfix zur Typbezeichnung + "_" vor Varaiblennamen in camelCase klein beginnend.
