@@ -33,3 +33,7 @@
  * /// kurze sinnvolle Beschrebung. 
  * /// \</summary\> 
  * /// \<param name="_uebergabeParameter"\> Was, woher?. \</param\> 
+
+# Stil
+
+Wir haben einen künstlerischen Gesamtanspruch und wollen positive Werte vermitteln.
