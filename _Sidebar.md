@@ -9,13 +9,13 @@
     - [Ideenpool (unsortiert)](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Ideenpool)
     - [Achievements](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Achievements)
  - Programmierung
+    - [Conventions](http://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Conventions)
     - [GameDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/GameDesign)
     - [LevelDesign](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/LevelDesign)
     - [Level-Progression](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Level-Progression)
     - [Mechaniken](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Mechaniken)
     - [Multithreading](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Multithreading)
     - [Grafik/Art](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Grafik)
-    - [Conventions](http://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Conventions)
  - Versionierung
     - [Update-Plan](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/Update-Plan)
     - [aktueller Fortschritt](https://github.com/Djimon/2ndTry-IcyMazeRunner/wiki/build)
