@@ -3,7 +3,7 @@
 - Yep, a Q-Level (Congrats, u found the secret chamber) // Diablo 3
 - Compulsive Hoarding (collected 500 Schrott) 
 - Welcome to Lag-Wars (activated random portation)
-- No-Lifer (wandering the Limbus 200 minutes, What is wrong with u?) // inception , HarryPotter7
+- No-Lifer (wandering the Limbus 120 minutes, What is wrong with u?) // inception , HarryPotter7
 - Rage against the machine? (Calm down!) // the band 
 - Enigma (solved all puzzles and ridles) // batman
 - Aaaaaarrrrghhhhh! (You killed the dark beast) // monthy python
