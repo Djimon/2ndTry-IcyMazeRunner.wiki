@@ -8,3 +8,4 @@
 - Enigma (solved all puzzles and ridles) // batman
 - Aaaaaarrrrghhhhh! (You killed the dark beast) // monthy python
 - U're fckd (You forgot your towel) // The Hitchhiker’s Guide to the Galaxy
+- Slaughtery (we knew u would like it) //slack'n'slay
