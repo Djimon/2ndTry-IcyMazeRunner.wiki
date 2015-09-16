@@ -10,3 +10,5 @@
 - Legend of the Lord of the Tribute of Mazeception (original title) // fürs 1. durchspeilen
 - U're fckd (You forgot your towel) // The Hitchhiker’s Guide to the Galaxy
 - Slaughtery (we knew u would like it) //slack'n'slay  während credits am ende
+- No one expects the Spanish Inquisitiion (Hidden EasterEgg?) // monthy python
+- 
